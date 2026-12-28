@@ -1,0 +1,12 @@
+{
+  "minutes": 2075259,
+  "duplicate_minutes": 0,
+  "missing_minutes": 25979,
+  "calendar_hours": 34589,
+  "complete_hours": 34085,
+  "modeled_hours": 32449,
+  "train": 25959,
+  "test": 6490,
+  "flags": 273,
+  "first_test": "2010-02-07 22:00:00"
+}

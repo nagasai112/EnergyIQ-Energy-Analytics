@@ -1,0 +1,17 @@
+CREATE DATABASE IF NOT EXISTS energyiq;
+USE energyiq;
+CREATE TABLE IF NOT EXISTS readings (
+  ts DATETIME PRIMARY KEY,
+  kwh DOUBLE NOT NULL,
+  kitchen DOUBLE NOT NULL,
+  laundry DOUBLE NOT NULL,
+  water_ac DOUBLE NOT NULL
+);
+CREATE TABLE IF NOT EXISTS predictions (
+  ts DATETIME PRIMARY KEY,
+  profile_id INT NOT NULL,
+  score DOUBLE NOT NULL,
+  flag TINYINT NOT NULL,
+  sample_name VARCHAR(5) NOT NULL,
+  FOREIGN KEY (ts) REFERENCES readings(ts)
+);
